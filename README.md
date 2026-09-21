@@ -1,201 +1,183 @@
-<!DOCTYPE html>
+# Saffa Mariam — Health Data Analytics Portfolio
 
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Saffa Mariam | Health Data Analyst</title>
-    <style>
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 40px 20px;
-            background-color: #fafafa;
-        }
-        h1 {
-            font-size: 2.5em;
-            margin-bottom: 10px;
-            color: #1a1a1a;
-        }
-        h2 {
-            font-size: 1.5em;
-            margin-top: 40px;
-            margin-bottom: 15px;
-            color: #2c3e50;
-            border-bottom: 2px solid #3498db;
-            padding-bottom: 10px;
-        }
-        h3 {
-            font-size: 1.25em;
-            margin-top: 10px;
-            color: #2c3e50;
-        }
-        .subtitle {
-            font-size: 1.2em;
-            color: #666;
-            margin-bottom: 30px;
-        }
-        .tagline {
-            background-color: #fff;
-            padding: 20px;
-            border-left: 4px solid #3498db;
-            margin: 30px 0;
-            font-style: italic;
-        }
-        .section {
-            background-color: #fff;
-            padding: 25px;
-            margin: 20px 0;
-            border-radius: 8px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-        }
-        .tools {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            margin-top: 15px;
-        }
-        .tool-tag {
-            background-color: #3498db;
-            color: white;
-            padding: 5px 15px;
-            border-radius: 20px;
-            font-size: 0.9em;
-        }
-        .tool-tag.learning {
-            background-color: #e74c3c;
-        }
-        a {
-            color: #3498db;
-            text-decoration: none;
-        }
-        a:hover {
-            text-decoration: underline;
-        }
-        .contact {
-            margin-top: 40px;
-            padding-top: 20px;
-            border-top: 1px solid #ddd;
-        }
-    </style>
-</head>
-<body>
+Personal portfolio documenting applied projects in health economics, healthcare data analytics, public health, pharmacovigilance, and health policy.
 
-```
-<h1>Saffa Mariam</h1>
-<div class="subtitle">Health Data Analyst | HEMAP @ University of Bologna</div>
+**Portfolio:** https://saffam.github.io/  
+**GitHub:** https://github.com/saffam  
+**LinkedIn:** https://www.linkedin.com/in/saffa-mariam/
 
-<div class="tagline">
-    Applying health economics and data analysis to real-world healthcare and policy questions.
-</div>
+## About
 
-<div class="section">
-    <h2>About</h2>
+I am an MSc student in Health Economics, Management and Policy (HEMAP) at the University of Bologna.
 
-    <p>
-        I am a Health Economics (HEMAP) Master's student at the University of Bologna,
-        developing practical skills in health economics, healthcare analytics, real-world
-        data, and evidence-based policy analysis.
-    </p>
+My work focuses on using publicly available and real-world healthcare data to investigate practical questions in health economics, public health, healthcare systems, pharmacovigilance, and health policy.
 
-    <p>
-        My work focuses on turning public healthcare data into clear, reproducible analyses
-        that can support research, health policy, and decision-making.
-    </p>
+The portfolio documents analytical projects from data preparation and statistical analysis through to visualisation, interpretation, and reproducible outputs.
 
-    <div class="tools">
-        <span class="tool-tag">Python</span>
-        <span class="tool-tag">Stata</span>
-        <span class="tool-tag">SPSS</span>
-        <span class="tool-tag">Excel</span>
-        <span class="tool-tag">SAP</span>
-        <span class="tool-tag learning">SQL (learning)</span>
-    </div>
-</div>
+## Technical Skills
 
-<div class="section">
-    <h2>Projects</h2>
+- Python
+- pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Stata
+- SPSS
+- Excel
+- SAP
+- SQL — currently developing
 
-    <h3>European Food Policy & Obesity Analysis</h3>
+## Projects
 
-    <p>
-        This project examines the relationship between food-policy characteristics
-        and adult obesity prevalence across 27 European countries using publicly
-        available data.
-    </p>
+### 1. Global Health Expenditure Efficiency
 
-    <p>
-        The analysis combines country-level obesity prevalence data with indicators
-        describing food-policy activity and policy instrument diversity. I used
-        Python and OLS regression to explore cross-country associations and
-        conducted model diagnostics, including residual and influence analysis.
-    </p>
+**Status:** Complete
 
-    <p>
-        The final model explained 19.7% of the variation in obesity prevalence
-        (R² = 0.1965; adjusted R² = 0.1296). The overall model p-value was 0.0724,
-        so the findings are presented as exploratory associations rather than
-        evidence of a causal relationship.
-    </p>
+Cross-country analysis of healthcare expenditure using the WHO Global Health Expenditure Database.
 
-    <p>
-        The project includes data documentation, regression outputs, diagnostic
-        results, and visualizations to make the analysis transparent and
-        reproducible.
-    </p>
+The project examines differences in:
 
-    <p>
-        <strong>Tools:</strong> Python, pandas, statsmodels, matplotlib,
-        regression analysis, data visualization.
-    </p>
+- Health expenditure per capita
+- Government health expenditure
+- Out-of-pocket expenditure
+- Health expenditure as a share of GDP
 
-    <p>
-        <a href="https://github.com/saffam/european-food-policy-obesity-analysis"
-           target="_blank">
-            View project on GitHub →
-        </a>
-    </p>
-</div>
+**Tools:** Python, pandas, Matplotlib
 
-<div class="section">
-    <h2>Writing</h2>
+---
 
-    <p>
-        Short analyses on health economics, health policy, healthcare data,
-        and digital health.
-    </p>
+### 2. The COVID-19 Health Financing Shock
 
-    <p><em>More writing coming soon.</em></p>
-</div>
+**Status:** Complete
 
-<div class="contact">
-    <h2>Contact</h2>
+Cross-country analysis examining how government and household healthcare financing changed during the COVID-19 period.
 
-    <p>
-        Email:
-        <a href="mailto:saffa.muhammadsaleem@studio.unibo.it">
-            saffa.muhammadsaleem@studio.unibo.it
-        </a>
-    </p>
+The analysis explores changes in:
 
-    <p>
-        GitHub:
-        <a href="https://github.com/saffam" target="_blank">
-            github.com/saffam
-        </a>
-    </p>
+- Government health expenditure
+- Household out-of-pocket expenditure
+- Overall healthcare spending
+- Cross-country financing patterns
 
-    <p>
-        LinkedIn:
-        <a href="https://www.linkedin.com/in/saffa-mariam/" target="_blank">
-            linkedin.com/in/saffa-mariam
-        </a>
-    </p>
-</div>
-```
+**Tools:** Python, pandas, Matplotlib
 
-</body>
-</html>
+---
+
+### 3. Pharmacovigilance Signal Detection — FDA FAERS Q1 2026
+
+**Status:** Complete
+
+Analysis of publicly available FDA FAERS data to examine reporting patterns for drugs, adverse events, and serious outcomes.
+
+The project demonstrates data cleaning, aggregation, exploratory analysis, and visualisation of spontaneous reporting data.
+
+An important limitation is that spontaneous reporting counts cannot independently establish incidence, causality, or comparative drug safety.
+
+**Tools:** Python, pandas, Matplotlib
+
+---
+
+### 4. Semaglutide Budget Impact Models
+
+**Status:** Complete
+
+Comparative Budget Impact Models for semaglutide (Wegovy) obesity management across the United Kingdom, United States, and Italy.
+
+The models examine:
+
+- Adult population estimation
+- Obesity prevalence
+- Eligible treatment populations
+- Treatment uptake scenarios
+- Annual treatment costs
+- Healthcare cost offsets where country-specific evidence is available
+- Five-year gross and net budget impact
+- Price and assumption sensitivity
+
+The project uses publicly available population, epidemiological, healthcare, and pharmaceutical data.
+
+**Repository:**  
+https://github.com/saffam/semaglutide-budget-impact-models
+
+**Tools:** Python, pandas, NumPy, Matplotlib, VS Code
+
+---
+
+### 5. European Food Policy & Obesity Analysis
+
+**Status:** Complete
+
+Exploratory cross-country analysis of food-policy environments and adult obesity prevalence across 27 European countries.
+
+The project combines publicly available obesity prevalence data with indicators of food-policy activity and policy instrument diversity.
+
+The analysis includes:
+
+- Data cleaning and harmonisation
+- Country-level comparison
+- Policy classification
+- Correlation analysis
+- OLS regression
+- Regression diagnostics
+- Data visualisation
+
+The final OLS model produced:
+
+| Metric | Result |
+|---|---:|
+| Countries | 27 |
+| R-squared | 0.1965 |
+| Adjusted R-squared | 0.1296 |
+| F-statistic | 2.935 |
+| Overall model p-value | 0.0724 |
+| AIC | 146.98 |
+| BIC | 150.87 |
+
+The model explains approximately 19.7% of the variation in obesity prevalence. The overall model does not meet the conventional 5% statistical significance threshold, so the results are presented as exploratory associations rather than causal evidence.
+
+**Repository:**  
+https://github.com/saffam/european-food-policy-obesity-analysis
+
+**Tools:** Python, pandas, NumPy, statsmodels, Matplotlib, Seaborn, Jupyter Notebook
+
+## Research Interests
+
+- Health economics
+- Health policy
+- Health technology assessment
+- Real-world evidence
+- Healthcare data analytics
+- Public health
+- Pharmacovigilance
+- Digital health
+- Healthcare systems
+- Health policy evaluation
+
+## Education
+
+### MSc Health Economics, Management and Policy
+
+Alma Mater Studiorum — Università di Bologna  
+Bologna, Italy
+
+### BBA Healthcare Management
+
+Jinnah Sindh Medical University  
+Karachi, Pakistan
+
+## Certifications
+
+- Google Project Management Professional Certificate — 2024
+- McKinsey Forward Program — 2025
+- Google AI Essentials — 2024
+- Excel Skills for Business — Macquarie University, 2023
+
+## Contact
+
+**Email:** saffa.muhammadsaleem@studio.unibo.it
+
+**Portfolio:** https://saffam.github.io/
+
+**GitHub:** https://github.com/saffam
+
+**LinkedIn:** https://www.linkedin.com/in/saffa-mariam/
