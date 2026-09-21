@@ -259,31 +259,61 @@
 
     <hr>
 
-    <h3>Project 5: European Food Policy &amp; Obesity Analysis</h3>
-    <p><em>Status: Complete | Focus: Health Economics, Public Health, Food Policy | Tools: Python, Jupyter Notebook, pandas and data visualisation</em></p>
+    <h3>Project 5: European Food Policy & Obesity Analysis</h3>
 
-    <p><strong>Question:</strong> How do obesity prevalence and selected food-policy environments differ across European countries, and what patterns can be observed between policy measures and population obesity outcomes?</p>
+<p>
+    <strong>Status:</strong> Complete |
+    <strong>Focus:</strong> Health Economics, Public Health, Food Policy
+</p>
 
-    <p>This project examines publicly available health and food-policy data to explore differences in obesity outcomes across European countries with different policy environments.</p>
+<p>
+    This project examines the relationship between food-policy characteristics
+    and adult obesity prevalence across 27 European countries using publicly
+    available data.
+</p>
 
-    <p><strong>Analysis includes:</strong></p>
-    <ul>
-        <li>Collection and preparation of publicly available country-level data</li>
-        <li>Data cleaning and harmonisation</li>
-        <li>Cross-country comparison of obesity outcomes</li>
-        <li>Comparison of selected food-policy environments</li>
-        <li>Exploratory statistical analysis</li>
-        <li>Data visualisation using Python</li>
-        <li>Interpretation of findings within the limitations of observational cross-country analysis</li>
-    </ul>
+<p>
+    The analysis combines country-level obesity prevalence data with indicators
+    describing food-policy activity and policy instrument diversity. I used
+    Python and OLS regression to explore cross-country associations and conducted
+    model diagnostics, including residual and influence analysis.
+</p>
 
-    <p><strong>Research approach:</strong> The project is exploratory rather than causal. Differences between countries may reflect many factors beyond food policy, including demographic, socioeconomic, dietary, healthcare, and measurement differences.</p>
+<p>
+    <strong>Key model results:</strong>
+</p>
 
-    <p><strong>Why this project matters:</strong> Food policy is an important area for public health and health economics research. Comparing policy environments and population outcomes provides a starting point for identifying questions that could be investigated further using longitudinal or more detailed country-level data.</p>
+<ul>
+    <li>27 countries included</li>
+    <li>R² = 0.1965</li>
+    <li>Adjusted R² = 0.1296</li>
+    <li>F-statistic = 2.935</li>
+    <li>Overall model p-value = 0.0724</li>
+</ul>
 
-    <p>
-        <a href="https://github.com/saffam/european-food-policy-obesity-analysis">View project on GitHub</a>
-    </p>
+<p>
+    The model explained approximately 19.7% of the variation in obesity
+    prevalence. The overall model does not meet the conventional 5% statistical
+    significance threshold, so the findings are presented as exploratory
+    associations rather than evidence of a causal relationship.
+</p>
+
+<p>
+    The project includes regression coefficients, model diagnostics,
+    residual analysis, visualisations, and documented data sources.
+</p>
+
+<p>
+    <strong>Tools:</strong> Python, pandas, NumPy, statsmodels,
+    Matplotlib, Seaborn, Jupyter Notebook.
+</p>
+
+<p>
+    <a href="https://github.com/saffam/european-food-policy-obesity-analysis"
+       target="_blank">
+        View project on GitHub →
+    </a>
+</p>
 
     <hr>
 
