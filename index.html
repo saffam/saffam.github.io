@@ -1,365 +1,106 @@
 <!DOCTYPE html>
-
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Saffa Mariam | Health Data Analyst</title>
-    <style>
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
-            line-height: 1.6;
-            color: #333;
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 40px 20px;
-            background-color: #fafafa;
-        }
-        h1 {
-            font-size: 2.5em;
-            margin-bottom: 10px;
-            color: #1a1a1a;
-        }
-        h2 {
-            font-size: 1.5em;
-            margin-top: 40px;
-            margin-bottom: 15px;
-            color: #2c3e50;
-            border-bottom: 2px solid #3498db;
-            padding-bottom: 10px;
-        }
-        h3 {
-            font-size: 1.2em;
-            color: #34495e;
-            margin-top: 25px;
-        }
-        .subtitle {
-            font-size: 1.2em;
-            color: #666;
-            margin-bottom: 30px;
-        }
-        .tagline {
-            background-color: #fff;
-            padding: 20px;
-            border-left: 4px solid #3498db;
-            margin: 30px 0;
-            font-style: italic;
-        }
-        .section {
-            background-color: #fff;
-            padding: 25px;
-            margin: 20px 0;
-            border-radius: 8px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-        }
-        .tools {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 10px;
-            margin-top: 15px;
-        }
-        .tool-tag {
-            background-color: #3498db;
-            color: white;
-            padding: 5px 15px;
-            border-radius: 20px;
-            font-size: 0.9em;
-        }
-        .tool-tag.learning {
-            background-color: #e74c3c;
-        }
-        a {
-            color: #3498db;
-            text-decoration: none;
-        }
-        a:hover {
-            text-decoration: underline;
-        }
-        .contact {
-            margin-top: 40px;
-            padding-top: 20px;
-            border-top: 1px solid #ddd;
-        }
-        .status {
-            color: #e74c3c;
-            font-weight: bold;
-        }
-        .education-item {
-            margin: 15px 0;
-        }
-        .education-title {
-            font-weight: bold;
-        }
-        .education-detail {
-            color: #666;
-            font-size: 0.95em;
-        }
-        img {
-            max-width: 100%;
-            border-radius: 8px;
-            margin-top: 15px;
-        }
-        hr {
-            margin: 30px 0;
-            border: none;
-            border-top: 1px solid #ddd;
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Saffa Mariam — Health Economics, Health Policy Evaluation and Data Analysis.">
+  <title>Saffa Mariam | Health Economics & Data Analysis</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#101d32;--navy2:#172944;--ink:#172338;--muted:#64748b;--blue:#4d83c7;--pale:#edf4fb;--line:#e4eaf1;--paper:#fff;--bg:#f7f9fc}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.7}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 44px));margin:auto}
+    .topbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-family:Manrope,sans-serif;font-weight:800;letter-spacing:-.04em;font-size:19px}.brand span{color:var(--blue)}
+    .navlinks{display:flex;gap:25px;align-items:center;font-size:13px;color:#536277}.navlinks a:hover{color:var(--blue)}.nav-cta{background:var(--navy);color:#fff;padding:10px 16px;border-radius:7px}
+    .hero{background:linear-gradient(115deg,#101d32 0%,#172d4a 70%,#24456b 100%);color:white;padding:100px 0 88px;position:relative;overflow:hidden}
+    .hero:after{content:"";position:absolute;width:500px;height:500px;border:1px solid rgba(255,255,255,.1);border-radius:50%;right:-100px;top:-210px;box-shadow:0 0 0 55px rgba(255,255,255,.025),0 0 0 110px rgba(255,255,255,.02)}
+    .eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#a9c9ee;font-weight:700}.hero h1{font:800 clamp(42px,6vw,70px)/1.08 Manrope,sans-serif;letter-spacing:-.055em;max-width:760px;margin:18px 0}
+    .hero h1 em{font-style:normal;color:#9dc4f0}.hero p{font-size:17px;color:#d1dceb;max-width:660px;margin:0 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;padding:12px 19px;border-radius:7px;font-weight:700;font-size:13px;align-items:center;gap:8px}.btn-light{background:white;color:var(--navy)}.btn-outline{border:1px solid rgba(255,255,255,.35);color:white}
+    .hero-meta{display:flex;gap:25px;flex-wrap:wrap;margin-top:42px;color:#c1d0e1;font-size:12px}.hero-meta span:before{content:"•";color:#8bb8e8;margin-right:9px}
+    section{padding:78px 0}.section-head{margin-bottom:30px}.kicker{font-size:11px;text-transform:uppercase;letter-spacing:.16em;color:var(--blue);font-weight:800}.section-head h2{font:800 clamp(27px,4vw,38px)/1.2 Manrope,sans-serif;letter-spacing:-.04em;margin:8px 0}.section-head p{color:var(--muted);max-width:650px;margin:8px 0 0}
+    .about-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:28px}.panel,.card{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:27px;box-shadow:0 8px 28px rgba(16,29,50,.035)}
+    .panel p{color:#536277;margin:0 0 14px}.focus-list{display:grid;gap:12px}.focus-item{padding:14px 15px;background:#f7f9fc;border-radius:9px;font-size:13px;font-weight:600}.focus-item small{display:block;color:var(--muted);font-weight:400;margin-top:2px}
+    .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.chip{font-size:12px;padding:7px 11px;background:var(--pale);color:#31577f;border-radius:99px;font-weight:600}
+    .projects{background:#f0f4f9}.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}.project{background:white;border:1px solid var(--line);border-radius:12px;padding:24px;display:flex;flex-direction:column;min-height:230px}.project-top{display:flex;justify-content:space-between;gap:10px;align-items:center}.num{font-size:11px;color:var(--blue);font-weight:800;letter-spacing:.12em}.tag{font-size:10px;background:#eef4fa;color:#46698e;border-radius:99px;padding:5px 9px;font-weight:700}.project h3{font:700 18px/1.35 Manrope,sans-serif;margin:17px 0 9px;letter-spacing:-.02em}.project p{font-size:13px;color:#64748b;margin:0 0 18px}.stack{margin-top:auto;font-size:11px;color:#42658a;font-weight:700}
+    .timeline{display:grid;grid-template-columns:1fr 1fr;gap:18px}.entry{border-left:2px solid #b9d1eb;padding:2px 0 3px 20px}.entry .date{font-size:11px;color:var(--blue);font-weight:800;letter-spacing:.08em;text-transform:uppercase}.entry h3{font:700 17px Manrope,sans-serif;margin:6px 0}.entry .place{font-size:13px;color:#64748b}.entry p{font-size:13px;color:#536277;margin:10px 0 0}
+    .cert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.cert{background:white;border:1px solid var(--line);border-radius:11px;padding:19px}.cert .issuer{font-size:10px;color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:.1em}.cert h3{font:700 14px/1.45 Manrope,sans-serif;margin:8px 0}.cert .year{font-size:12px;color:var(--muted)}
+    .education{background:var(--navy);color:white}.education .section-head p{color:#bdcadd}.edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.edu{border:1px solid rgba(255,255,255,.16);border-radius:11px;padding:23px;background:rgba(255,255,255,.04)}.edu h3{font:700 17px Manrope;margin:8px 0}.edu p{font-size:13px;color:#c3d0df;margin:5px 0}.edu .date{font-size:11px;color:#9dc4f0;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+    .contact{background:#eaf1f8}.contact-box{background:white;border:1px solid var(--line);border-radius:14px;padding:30px;display:flex;justify-content:space-between;gap:25px;align-items:center}.contact-box h2{font:800 27px Manrope;letter-spacing:-.04em;margin:0 0 7px}.contact-box p{margin:0;color:var(--muted);font-size:14px}.contact-links{display:flex;gap:10px;flex-wrap:wrap}.contact-links a{font-size:12px;font-weight:700;border:1px solid var(--line);padding:10px 13px;border-radius:7px}
+    footer{padding:25px 0;color:#7b8798;font-size:11px}.footer-inner{display:flex;justify-content:space-between;gap:15px}
+    @media(max-width:760px){.navlinks{gap:12px}.navlinks a:not(.nav-cta){display:none}.hero{padding:75px 0 65px}.about-grid,.project-grid,.timeline,.edu-grid{grid-template-columns:1fr}.cert-grid{grid-template-columns:1fr 1fr}.contact-box{align-items:flex-start;flex-direction:column}section{padding:60px 0}}
+    @media(max-width:440px){.wrap{width:min(100% - 30px,1120px)}.cert-grid{grid-template-columns:1fr}.hero h1{font-size:42px}.hero-meta{gap:10px;flex-direction:column}}
+  </style>
 </head>
 <body>
-
-```
-<h1>Saffa Mariam</h1>
-<div class="subtitle">Health Data Analyst | HEMAP @ University of Bologna</div>
-
-<div class="tagline">
-    Building health data analytics skills in public. Bridging healthcare management training with technical execution for digital health, pharma, and health economics.
-</div>
-
-<div class="section">
-    <h2>About</h2>
-    <p>I am a Health Economics, Management and Policy (HEMAP) Master's student at the University of Bologna. I hold a BBA in Healthcare Management from Jinnah Sindh Medical University.</p>
-
-    <p>My professional experience spans project support in data visualization and process optimization, and HR operations with a focus on disability inclusion and stakeholder coordination. I am now developing a research and analytics profile at the intersection of health economics, public health, digital health, and healthcare data.</p>
-
-    <p>I am particularly interested in using real-world and publicly available data to answer practical health policy and healthcare management questions. I document my analytical work openly so that the methods, data sources, and outputs can be reviewed and reproduced.</p>
-
-    <div class="tools">
-        <span class="tool-tag">Python</span>
-        <span class="tool-tag">Stata</span>
-        <span class="tool-tag">SPSS</span>
-        <span class="tool-tag">Excel</span>
-        <span class="tool-tag">SAP</span>
-        <span class="tool-tag learning">Data Analytics</span>
+<header class="topbar"><div class="wrap"><nav>
+  <a class="brand" href="#home">Saffa<span>.</span></a>
+  <div class="navlinks"><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#certifications">Certifications</a><a class="nav-cta" href="#contact">Contact</a></div>
+</nav></div></header>
+<main>
+<section class="hero" id="home"><div class="wrap">
+  <div class="eyebrow">Health Economics · Policy Evaluation · Data Analysis</div>
+  <h1>Turning health data into <em>meaningful evidence.</em></h1>
+  <p>I'm Saffa Mariam, an MSc candidate at the University of Bologna with a background in healthcare management. I build analytical projects exploring health financing, pharmaceutical economics, public health and healthcare policy.</p>
+  <div class="actions"><a class="btn btn-light" href="#projects">Explore my work ↗</a><a class="btn btn-outline" href="mailto:saffa.muhammadsaleem@studio.unibo.it">Get in touch</a></div>
+  <div class="hero-meta"><span>Bologna, Italy</span><span>University of Bologna</span><span>Open to research opportunities</span></div>
+</div></section>
+<section id="about"><div class="wrap">
+  <div class="section-head"><div class="kicker">01 / About</div><h2>Research-minded. Data-driven. Healthcare-focused.</h2><p>A focused profile at the intersection of health economics, policy research and applied data analysis.</p></div>
+  <div class="about-grid">
+    <div class="panel"><p>I am pursuing an MSc in Health Economics, Management and Policy at the University of Bologna, building on a BBA in Healthcare Management from Jinnah Sindh Medical University.</p><p>My work uses public health, pharmaceutical and healthcare datasets to investigate practical questions—from cross-country health-financing patterns to budget-impact modelling and pharmacovigilance reporting. I aim to make analyses transparent, reproducible and clear about their assumptions and limitations.</p><p>I am particularly interested in research assistant opportunities in health economics and health policy evaluation.</p>
+      <div class="chips"><span class="chip">Python</span><span class="chip">Stata</span><span class="chip">SPSS</span><span class="chip">Excel</span><span class="chip">SAP Reporting</span><span class="chip">Jupyter Notebook</span><span class="chip">GitHub</span></div>
     </div>
-</div>
-
-<div class="section">
-    <h2>Education</h2>
-
-    <div class="education-item">
-        <div class="education-title">MSc in Health Economics, Management and Policy (HEMAP)</div>
-        <div class="education-detail">Alma Mater Studiorum — Università di Bologna | 2025–Current | Bologna, Italy</div>
-    </div>
-
-    <div class="education-item">
-        <div class="education-title">BBA in Healthcare Management</div>
-        <div class="education-detail">Jinnah Sindh Medical University | 2018–2023 | Karachi, Pakistan</div>
-    </div>
-</div>
-
-<div class="section">
-    <h2>Projects</h2>
-
-    <h3>Project 1: Global Health Expenditure Efficiency</h3>
-    <p><em>Status: Complete | Tools: Python, pandas, matplotlib | Data: WHO Global Health Expenditure Database (2015–2022)</em></p>
-
-    <p><strong>Question:</strong> Which countries achieve different patterns of health financing in terms of government spending, out-of-pocket expenditure, and health spending relative to GDP?</p>
-
-    <p><strong>Key Findings:</strong></p>
-    <ul>
-        <li><strong>Large spending gap:</strong> Health expenditure per capita varies substantially across countries, with the United States spending considerably more than lower-income countries included in the analysis.</li>
-        <li><strong>Government financing matters:</strong> Countries differ substantially in the share of healthcare spending financed through government sources versus households.</li>
-        <li><strong>US spending is an outlier:</strong> The United States has a substantially higher health expenditure share of GDP than the European countries examined.</li>
-        <li><strong>Out-of-pocket burden:</strong> Several lower-income countries rely much more heavily on direct household payments for healthcare.</li>
-    </ul>
-
-    <p><strong>Policy Implications:</strong></p>
-    <ul>
-        <li>The analysis highlights substantial differences in healthcare financing structures across countries.</li>
-        <li>High household out-of-pocket spending can create financial barriers to healthcare access.</li>
-        <li>Cross-country comparisons provide a useful starting point for examining health-system financing and efficiency.</li>
-    </ul>
-
-    <p><img src="health_expenditure_charts.png" alt="Health Expenditure Analysis Charts"></p>
-
-    <p>
-        <a href="https://github.com/saffam/saffam.github.io/blob/main/health_expenditure_charts.png">View full chart</a> |
-        <a href="https://github.com/saffam/saffam.github.io">View code on GitHub</a>
-    </p>
-
-    <hr>
-
-    <h3>Project 2: The COVID-19 Health Financing Shock</h3>
-    <p><em>Status: Complete | Tools: Python, pandas, matplotlib | Data: WHO Global Health Expenditure Database (2019–2021)</em></p>
-
-    <p><strong>Question:</strong> When COVID-19 hit, how did government and household healthcare financing change across different health systems?</p>
-
-    <p><strong>Key Findings:</strong></p>
-    <ul>
-        <li><strong>Different financing responses:</strong> Countries varied considerably in how public and household health expenditure changed during the pandemic.</li>
-        <li><strong>Household burden:</strong> Some countries experienced increases in out-of-pocket spending despite increases in overall health expenditure.</li>
-        <li><strong>Cross-country variation:</strong> The analysis identified different patterns of financing response across the countries examined.</li>
-        <li><strong>Health-system resilience:</strong> Changes in public financing provide one perspective for examining how health systems responded to the financial shock of COVID-19.</li>
-    </ul>
-
-    <p><strong>Policy Implications:</strong></p>
-    <ul>
-        <li>Government financing capacity can influence how health systems absorb major shocks.</li>
-        <li>Changes in household out-of-pocket spending are important when assessing the financial consequences of a health crisis.</li>
-        <li>Public financing data can provide an initial basis for comparing health-system responses to major disruptions.</li>
-    </ul>
-
-    <p><img src="covid_shock_modern.png" alt="COVID-19 Health Financing Shock Analysis"></p>
-
-    <p>
-        <a href="https://github.com/saffam/saffam.github.io/blob/main/covid_shock_modern.png">View full chart</a> |
-        <a href="https://github.com/saffam/saffam.github.io">View code on GitHub</a>
-    </p>
-
-    <hr>
-
-    <h3>Project 3: Pharmacovigilance Signal Detection — FDA FAERS Q1 2026</h3>
-    <p><em>Status: Complete | Tools: Python, pandas, matplotlib | Data: FDA Adverse Event Reporting System (FAERS) Q1 2026</em></p>
-
-    <p><strong>Question:</strong> What patterns can be identified in publicly available post-market adverse event reporting data?</p>
-
-    <p><strong>Analysis:</strong></p>
-    <ul>
-        <li>Processed a large publicly available FAERS dataset from Q1 2026.</li>
-        <li>Examined reported drugs, adverse-event terms, and serious outcome categories.</li>
-        <li>Used Python to clean, aggregate, analyse, and visualise pharmacovigilance data.</li>
-        <li>Explored reporting patterns that could be used to identify areas for further safety investigation.</li>
-    </ul>
-
-    <p><strong>Important limitation:</strong> FAERS is a spontaneous reporting system. Report counts cannot by themselves establish incidence, causality, or comparative drug safety.</p>
-
-    <p><img src="faers_pharma_vigilance.png" alt="FAERS Pharmacovigilance Analysis"></p>
-
-    <p>
-        <a href="https://github.com/saffam/saffam.github.io/blob/main/faers_pharma_vigilance.png">View full chart</a> |
-        <a href="https://github.com/saffam/saffam.github.io">View code on GitHub</a>
-    </p>
-
-    <hr>
-
-    <h3>Project 4: Semaglutide Budget Impact Models</h3>
-    <p><em>Status: Complete | Tools: Python, pandas, data analysis and visualisation | Data: Public healthcare and official population sources</em></p>
-
-    <p><strong>Question:</strong> What could be the potential five-year budget impact of semaglutide-based obesity treatment across different healthcare systems?</p>
-
-    <p>This project develops comparative Budget Impact Models (BIMs) for semaglutide (Wegovy) obesity management across the United Kingdom, United States, and Italy.</p>
-
-    <p><strong>Model components:</strong></p>
-    <ul>
-        <li>Adult population estimation</li>
-        <li>Obesity prevalence and eligible population estimation</li>
-        <li>Treatment uptake scenarios</li>
-        <li>Annual treatment costs</li>
-        <li>Healthcare cost offsets where country-specific evidence is available</li>
-        <li>Five-year gross and net budget impact</li>
-        <li>Price and assumption sensitivity analysis</li>
-    </ul>
-
-    <p><strong>Research approach:</strong> The models use publicly available population, epidemiological, healthcare, and pharmaceutical data. Country-specific assumptions and sources are documented in the repository to make the calculations traceable and reproducible.</p>
-
-    <p>
-        <a href="https://github.com/saffam/semaglutide-budget-impact-models">View the complete Semaglutide Budget Impact Models project on GitHub</a>
-    </p>
-
-    <hr>
-
-    <h3>Project 5: European Food Policy & Obesity Analysis</h3>
-
-<p>
-    <strong>Status:</strong> Complete |
-    <strong>Focus:</strong> Health Economics, Public Health, Food Policy
-</p>
-
-<p>
-    This project examines the relationship between food-policy characteristics
-    and adult obesity prevalence across 27 European countries using publicly
-    available data.
-</p>
-
-<p>
-    The analysis combines country-level obesity prevalence data with indicators
-    describing food-policy activity and policy instrument diversity. I used
-    Python and OLS regression to explore cross-country associations and conducted
-    model diagnostics, including residual and influence analysis.
-</p>
-
-<p>
-    <strong>Key model results:</strong>
-</p>
-
-<ul>
-    <li>27 countries included</li>
-    <li>R² = 0.1965</li>
-    <li>Adjusted R² = 0.1296</li>
-    <li>F-statistic = 2.935</li>
-    <li>Overall model p-value = 0.0724</li>
-</ul>
-
-<p>
-    The model explained approximately 19.7% of the variation in obesity
-    prevalence. The overall model does not meet the conventional 5% statistical
-    significance threshold, so the findings are presented as exploratory
-    associations rather than evidence of a causal relationship.
-</p>
-
-<p>
-    The project includes regression coefficients, model diagnostics,
-    residual analysis, visualisations, and documented data sources.
-</p>
-
-<p>
-    <strong>Tools:</strong> Python, pandas, NumPy, statsmodels,
-    Matplotlib, Seaborn, Jupyter Notebook.
-</p>
-
-<p>
-    <a href="https://github.com/saffam/european-food-policy-obesity-analysis"
-       target="_blank">
-        View project on GitHub →
-    </a>
-</p>
-
-    <hr>
-
-    <p>
-        <em>
-        Current research interests: health economics, public health policy, digital health, real-world evidence, pharmacovigilance, genomics and healthcare data analytics.
-        </em>
-    </p>
-
-</div>
-
-<div class="section">
-    <h2>Writing</h2>
-
-    <p><em>Short analyses on health tech, health economics, public health, and digital health operations.</em></p>
-
-    <p>Coming soon:</p>
-
-    <ul>
-        <li>What SAP Dashboards Teach Us About EHR Interoperability</li>
-        <li>The Real Cost of AI Scribes in Italian Primary Care</li>
-        <li>Why Value-Based Care Contracts Fail Without Real-Time Data</li>
-    </ul>
-</div>
-
-<div class="section">
-    <h2>Certifications</h2>
-
-    <ul>
-        <li>Google Project Management Professional Certificate — 2024</li>
-        <li>McKinsey Forward Program — 2025</li>
-        <li>Google AI Essentials — 2024</li>
-        <li>Excel Skills for Business (Macquarie University) — 2023</li>
-    </ul>
-</div>
-
-<div class="contact">
-    <h2>Contact</h2>
-
-    <p>Email: <a href="mailto:saffa.muhammadsaleem@studio.unibo.it">saffa.muhammadsaleem@studio.unibo.it</a></p>
-
-    <p>GitHub: <a href="https://github.com/saffam">github.com/saffam</a></p>
-
-    <p>LinkedIn: <a href="https://linkedin.com/in/saffa-mariam">linkedin.com/in/saffa-mariam</a></p>
-</div>
-```
-
-</body>
-</html>
+    <div class="panel"><div class="kicker">Areas of interest</div><div class="focus-list" style="margin-top:15px">
+      <div class="focus-item">Health economics<small>Pharmacoeconomics and budget-impact modelling</small></div>
+      <div class="focus-item">Health policy evaluation<small>Regression analysis and cross-country research</small></div>
+      <div class="focus-item">Healthcare financing<small>Public and household expenditure patterns</small></div>
+      <div class="focus-item">Real-world evidence<small>Pharmacovigilance and public datasets</small></div>
+    </div></div>
+  </div>
+</div></section>
+<section class="projects" id="projects"><div class="wrap">
+  <div class="section-head"><div class="kicker">02 / Selected work</div><h2>Research & analytical projects</h2><p>Independent projects using public datasets to explore questions in health systems, policy and pharmaceutical economics.</p></div>
+  <div class="project-grid">
+    <article class="project"><div class="project-top"><span class="num">PROJECT 01</span><span class="tag">Policy research</span></div><h3>European Food Policy & Obesity Analysis</h3><p>Explored food-policy indicators and adult obesity prevalence across 27 European countries using OLS regression. Included residual and influence diagnostics, with findings framed as exploratory associations rather than causal effects.</p><div class="stack">Python · pandas · NumPy · statsmodels · Seaborn</div></article>
+    <article class="project"><div class="project-top"><span class="num">PROJECT 02</span><span class="tag">Health financing</span></div><h3>COVID-19 Health Financing Shock</h3><p>Compared changes in government and household health-financing shares across 17 countries between 2019 and 2021 to describe shifts in financing composition during the pandemic.</p><div class="stack">WHO GHED · Python · pandas · Matplotlib</div></article>
+    <article class="project"><div class="project-top"><span class="num">PROJECT 03</span><span class="tag">Health systems</span></div><h3>Global Health Expenditure Efficiency</h3><p>Compared health-financing indicators across 10 countries over 2015–2022, examining government and household financing shares and differences in expenditure composition.</p><div class="stack">WHO GHED · Python · pandas · Matplotlib</div></article>
+    <article class="project"><div class="project-top"><span class="num">PROJECT 04</span><span class="tag">Pharmacoeconomics</span></div><h3>Semaglutide Budget-Impact Models</h3><p>Built five-year budget-impact models for the UK, USA and Italy using public population, epidemiological, healthcare and drug-cost data. Modelled eligible populations, uptake, annual costs, cost offsets and sensitivity scenarios.</p><div class="stack">Python · pandas · NumPy · Matplotlib</div></article>
+    <article class="project"><div class="project-top"><span class="num">PROJECT 05</span><span class="tag">Drug safety data</span></div><h3>Pharmacovigilance Signal Detection</h3><p>Cleaned and analysed FDA FAERS Q1 2026 spontaneous adverse-event reports to characterise reporting patterns and present exploratory findings through data visualisation.</p><div class="stack">FDA FAERS · Python · pandas · Matplotlib</div></article>
+  </div>
+</div></section>
+<section id="experience"><div class="wrap">
+  <div class="section-head"><div class="kicker">03 / Experience</div><h2>Professional experience</h2><p>Project support, operational reporting and cross-functional coordination.</p></div>
+  <div class="timeline">
+    <div class="card"><div class="entry"><div class="date">February 2024 – April 2024</div><h3>Project Support Intern — Data & Operations</h3><div class="place">Pakistan Petroleum Limited (PPL) · Karachi, Pakistan</div><p>Built SAP-driven performance dashboards tracking 3+ departmental KPIs and supported improvements to manual reporting workflows. Contributed to a process-optimisation initiative across HR, Finance and Operations. Coordinated an International Women’s Day event for 200+ attendees and analysed post-event feedback.</p></div></div>
+    <div class="card"><div class="entry"><div class="date">May 2023 – June 2023</div><h3>HR Project Support Intern — Diversity & Inclusion</h3><div class="place">Habib Bank Limited (HBL) · Karachi, Pakistan</div><p>Supported sign-language training, webinars and internship initiatives reaching 50+ participants. Worked with Karachi Vocational Training Center on inclusive-employment outreach.</p></div></div>
+  </div>
+</div></section>
+<section class="education" id="education"><div class="wrap">
+  <div class="section-head"><div class="kicker">04 / Education</div><h2>Academic background</h2><p>Healthcare management foundations, advanced health economics and policy training.</p></div>
+  <div class="edu-grid">
+    <div class="edu"><div class="date">September 2024 – Present · Expected July 2027</div><h3>MSc, Health Economics, Management and Policy (HEMAP)</h3><p>University of Bologna · Bologna, Italy</p><p>Relevant coursework: Health Policy Evaluation, Econometrics, Statistics for Healthcare, Pharmaceutical Economics and Health Management.</p></div>
+    <div class="edu"><div class="date">March 2018 – February 2023</div><h3>BBA, Healthcare Management</h3><p>Jinnah Sindh Medical University · Karachi, Pakistan</p><p>GPA: 3.72 / 4.00 · Relevant coursework: Hospital Operations, Health Information Systems, Business Analytics and Strategic Management.</p></div>
+  </div>
+</div></section>
+<section id="certifications"><div class="wrap">
+  <div class="section-head"><div class="kicker">05 / Professional development</div><h2>Certifications & programmes</h2><p>Additional learning across pharmaceutical development, analytics, project management and business.</p></div>
+  <div class="cert-grid">
+    <div class="cert"><div class="issuer">Forage · Pfizer</div><h3>Molecule to Market Job Simulation</h3><div class="year">October 2026</div></div>
+    <div class="cert"><div class="issuer">McKinsey.org</div><h3>McKinsey.org Forward Program</h3><div class="year">July 2025</div></div>
+    <div class="cert"><div class="issuer">Google · Coursera</div><h3>Google AI Essentials</h3><div class="year">May 2024</div></div>
+    <div class="cert"><div class="issuer">Google · Coursera</div><h3>Google Project Management Professional Certificate</h3><div class="year">February 2024</div></div>
+    <div class="cert"><div class="issuer">Google · Coursera</div><h3>Google Data Analytics Professional Certificate</h3><div class="year">2023</div></div>
+    <div class="cert"><div class="issuer">Macquarie University · Coursera</div><h3>Excel Skills for Business: Essentials</h3><div class="year">May 2023</div></div>
+  </div>
+</div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="contact-box">
+  <div><div class="kicker">06 / Contact</div><h2>Let's connect.</h2><p>For research opportunities, collaboration or professional enquiries.</p></div>
+  <div class="contact-links"><a href="mailto:saffa.muhammadsaleem@studio.unibo.it">Email ↗</a><a href="https://www.linkedin.com/in/saffa-mariam/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/saffam" target="_blank" rel="noopener">GitHub ↗</a></div>
+</div></div></section>
+</main>
+<footer><div class="wrap footer-inner"><span>© <span id="year"></span> Saffa Mariam</span><span>Health Economics · Policy Evaluation · Data Analysis</span></div></footer>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body></html>
