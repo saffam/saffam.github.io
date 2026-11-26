@@ -1,106 +1,1296 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Saffa Mariam — Health Economics, Health Policy Evaluation and Data Analysis.">
-  <title>Saffa Mariam | Health Economics & Data Analysis</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <style>
-    :root{--navy:#101d32;--navy2:#172944;--ink:#172338;--muted:#64748b;--blue:#4d83c7;--pale:#edf4fb;--line:#e4eaf1;--paper:#fff;--bg:#f7f9fc}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.7}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 44px));margin:auto}
-    .topbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.92);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
-    nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-family:Manrope,sans-serif;font-weight:800;letter-spacing:-.04em;font-size:19px}.brand span{color:var(--blue)}
-    .navlinks{display:flex;gap:25px;align-items:center;font-size:13px;color:#536277}.navlinks a:hover{color:var(--blue)}.nav-cta{background:var(--navy);color:#fff;padding:10px 16px;border-radius:7px}
-    .hero{background:linear-gradient(115deg,#101d32 0%,#172d4a 70%,#24456b 100%);color:white;padding:100px 0 88px;position:relative;overflow:hidden}
-    .hero:after{content:"";position:absolute;width:500px;height:500px;border:1px solid rgba(255,255,255,.1);border-radius:50%;right:-100px;top:-210px;box-shadow:0 0 0 55px rgba(255,255,255,.025),0 0 0 110px rgba(255,255,255,.02)}
-    .eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#a9c9ee;font-weight:700}.hero h1{font:800 clamp(42px,6vw,70px)/1.08 Manrope,sans-serif;letter-spacing:-.055em;max-width:760px;margin:18px 0}
-    .hero h1 em{font-style:normal;color:#9dc4f0}.hero p{font-size:17px;color:#d1dceb;max-width:660px;margin:0 0 30px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{display:inline-flex;padding:12px 19px;border-radius:7px;font-weight:700;font-size:13px;align-items:center;gap:8px}.btn-light{background:white;color:var(--navy)}.btn-outline{border:1px solid rgba(255,255,255,.35);color:white}
-    .hero-meta{display:flex;gap:25px;flex-wrap:wrap;margin-top:42px;color:#c1d0e1;font-size:12px}.hero-meta span:before{content:"•";color:#8bb8e8;margin-right:9px}
-    section{padding:78px 0}.section-head{margin-bottom:30px}.kicker{font-size:11px;text-transform:uppercase;letter-spacing:.16em;color:var(--blue);font-weight:800}.section-head h2{font:800 clamp(27px,4vw,38px)/1.2 Manrope,sans-serif;letter-spacing:-.04em;margin:8px 0}.section-head p{color:var(--muted);max-width:650px;margin:8px 0 0}
-    .about-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:28px}.panel,.card{background:var(--paper);border:1px solid var(--line);border-radius:13px;padding:27px;box-shadow:0 8px 28px rgba(16,29,50,.035)}
-    .panel p{color:#536277;margin:0 0 14px}.focus-list{display:grid;gap:12px}.focus-item{padding:14px 15px;background:#f7f9fc;border-radius:9px;font-size:13px;font-weight:600}.focus-item small{display:block;color:var(--muted);font-weight:400;margin-top:2px}
-    .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.chip{font-size:12px;padding:7px 11px;background:var(--pale);color:#31577f;border-radius:99px;font-weight:600}
-    .projects{background:#f0f4f9}.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}.project{background:white;border:1px solid var(--line);border-radius:12px;padding:24px;display:flex;flex-direction:column;min-height:230px}.project-top{display:flex;justify-content:space-between;gap:10px;align-items:center}.num{font-size:11px;color:var(--blue);font-weight:800;letter-spacing:.12em}.tag{font-size:10px;background:#eef4fa;color:#46698e;border-radius:99px;padding:5px 9px;font-weight:700}.project h3{font:700 18px/1.35 Manrope,sans-serif;margin:17px 0 9px;letter-spacing:-.02em}.project p{font-size:13px;color:#64748b;margin:0 0 18px}.stack{margin-top:auto;font-size:11px;color:#42658a;font-weight:700}
-    .timeline{display:grid;grid-template-columns:1fr 1fr;gap:18px}.entry{border-left:2px solid #b9d1eb;padding:2px 0 3px 20px}.entry .date{font-size:11px;color:var(--blue);font-weight:800;letter-spacing:.08em;text-transform:uppercase}.entry h3{font:700 17px Manrope,sans-serif;margin:6px 0}.entry .place{font-size:13px;color:#64748b}.entry p{font-size:13px;color:#536277;margin:10px 0 0}
-    .cert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.cert{background:white;border:1px solid var(--line);border-radius:11px;padding:19px}.cert .issuer{font-size:10px;color:var(--blue);font-weight:800;text-transform:uppercase;letter-spacing:.1em}.cert h3{font:700 14px/1.45 Manrope,sans-serif;margin:8px 0}.cert .year{font-size:12px;color:var(--muted)}
-    .education{background:var(--navy);color:white}.education .section-head p{color:#bdcadd}.edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.edu{border:1px solid rgba(255,255,255,.16);border-radius:11px;padding:23px;background:rgba(255,255,255,.04)}.edu h3{font:700 17px Manrope;margin:8px 0}.edu p{font-size:13px;color:#c3d0df;margin:5px 0}.edu .date{font-size:11px;color:#9dc4f0;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
-    .contact{background:#eaf1f8}.contact-box{background:white;border:1px solid var(--line);border-radius:14px;padding:30px;display:flex;justify-content:space-between;gap:25px;align-items:center}.contact-box h2{font:800 27px Manrope;letter-spacing:-.04em;margin:0 0 7px}.contact-box p{margin:0;color:var(--muted);font-size:14px}.contact-links{display:flex;gap:10px;flex-wrap:wrap}.contact-links a{font-size:12px;font-weight:700;border:1px solid var(--line);padding:10px 13px;border-radius:7px}
-    footer{padding:25px 0;color:#7b8798;font-size:11px}.footer-inner{display:flex;justify-content:space-between;gap:15px}
-    @media(max-width:760px){.navlinks{gap:12px}.navlinks a:not(.nav-cta){display:none}.hero{padding:75px 0 65px}.about-grid,.project-grid,.timeline,.edu-grid{grid-template-columns:1fr}.cert-grid{grid-template-columns:1fr 1fr}.contact-box{align-items:flex-start;flex-direction:column}section{padding:60px 0}}
-    @media(max-width:440px){.wrap{width:min(100% - 30px,1120px)}.cert-grid{grid-template-columns:1fr}.hero h1{font-size:42px}.hero-meta{gap:10px;flex-direction:column}}
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Saffa Mariam — Health Economics & Innovation</title>
+<meta name="description" content="Saffa Mariam — Health Economics, Healthcare Research, Data Analysis and Digital Health Innovation.">
+<meta name="theme-color" content="#f7f6f2">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --bg: #f7f6f2;
+  --white: #fff;
+  --ink: #17241f;
+  --muted: #737b73;
+  --green: #526e5d;
+  --green-dark: #233d31;
+  --green-pale: #e8eee8;
+  --line: #e5e5dc;
+  --serif: "DM Serif Display", Georgia, serif;
+  --sans: "DM Sans", sans-serif;
+  --heading: "Manrope", sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 85px; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--sans);
+  line-height: 1.7;
+}
+
+a { color: inherit; text-decoration: none; }
+
+button { font: inherit; }
+
+.wrap {
+  width: min(1120px, calc(100% - 48px));
+  margin: auto;
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(247,246,242,.94);
+  backdrop-filter: blur(15px);
+  border-bottom: 1px solid var(--line);
+}
+
+.nav {
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.brand {
+  font: 800 21px var(--heading);
+  letter-spacing: -.07em;
+}
+
+.brand span { color: var(--green); }
+
+.navlinks {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+  font-size: 12px;
+  color: #606b62;
+}
+
+.navlinks a:hover { color: var(--green); }
+
+.nav-cta {
+  background: var(--green-dark);
+  color: white !important;
+  padding: 11px 17px;
+  border-radius: 4px;
+}
+
+.menu-btn {
+  display: none;
+  border: 0;
+  background: none;
+  font-size: 23px;
+  cursor: pointer;
+}
+
+.hero {
+  padding: 105px 0 90px;
+  overflow: hidden;
+  position: relative;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.4fr .6fr;
+  align-items: center;
+  gap: 60px;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: .18em;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--green);
+}
+
+.hero h1 {
+  font: 400 clamp(49px, 6.7vw, 79px)/1.08 var(--serif);
+  letter-spacing: -.045em;
+  max-width: 760px;
+  margin: 24px 0;
+}
+
+.hero h1 em {
+  color: var(--green);
+  font-weight: 400;
+}
+
+.hero-description {
+  max-width: 590px;
+  font-size: 16px;
+  color: #68736a;
+  line-height: 1.9;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 20px;
+  font-size: 12px;
+  font-weight: 700;
+  border-radius: 4px;
+  transition: .2s;
+}
+
+.btn-primary {
+  background: var(--green-dark);
+  color: white;
+}
+
+.btn-primary:hover {
+  background: var(--green);
+  transform: translateY(-2px);
+}
+
+.btn-secondary {
+  border: 1px solid #cbd1c9;
+}
+
+.btn-secondary:hover { background: white; }
+
+.hero-note {
+  margin-top: 42px;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.hero-art {
+  min-height: 370px;
+  background: var(--green-dark);
+  border-radius: 48% 48% 4px 4px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.hero-art:before,
+.hero-art:after {
+  content: "";
+  position: absolute;
+  border: 1px solid rgba(255,255,255,.19);
+  border-radius: 50%;
+  width: 290px;
+  height: 290px;
+}
+
+.hero-art:after {
+  width: 220px;
+  height: 220px;
+}
+
+.monogram {
+  font: 400 112px var(--serif);
+  color: #e3e9dc;
+  z-index: 1;
+  letter-spacing: -.08em;
+}
+
+.art-label {
+  position: absolute;
+  bottom: 23px;
+  left: 0;
+  right: 0;
+  text-align: center;
+  color: #d3ddcf;
+  font-size: 10px;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+}
+
+.intro-strip {
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 21px 0;
+}
+
+.strip-inner {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 15px;
+  color: #68736a;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+}
+
+.strip-inner span:before {
+  content: "✳";
+  color: var(--green);
+  margin-right: 10px;
+}
+
+section { padding: 95px 0; }
+
+.section-label {
+  color: var(--green);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: .18em;
+  font-weight: 800;
+}
+
+.section-title {
+  font: 400 clamp(34px, 4vw, 49px)/1.2 var(--serif);
+  letter-spacing: -.025em;
+  margin: 12px 0;
+}
+
+.section-description {
+  color: var(--muted);
+  font-size: 14px;
+  max-width: 590px;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1.25fr .75fr;
+  gap: 65px;
+  margin-top: 35px;
+}
+
+.about-copy p {
+  color: #68736a;
+  font-size: 14px;
+  line-height: 2;
+  margin-top: 0;
+  margin-bottom: 19px;
+}
+
+.about-aside {
+  border-left: 1px solid var(--line);
+  padding-left: 28px;
+}
+
+.aside-title {
+  font: 700 13px var(--heading);
+  margin-bottom: 17px;
+}
+
+.interest {
+  padding: 13px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.interest strong {
+  display: block;
+  font-size: 13px;
+}
+
+.interest small {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 23px;
+}
+
+.skill {
+  padding: 7px 12px;
+  background: var(--green-pale);
+  color: var(--green-dark);
+  font-size: 11px;
+  border-radius: 30px;
+}
+
+.work-section { background: #eeefe9; }
+
+.work-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filter {
+  background: transparent;
+  border: 1px solid #d5d9d0;
+  border-radius: 30px;
+  padding: 8px 13px;
+  color: #68736a;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.filter.active,
+.filter:hover {
+  background: var(--green-dark);
+  color: white;
+  border-color: var(--green-dark);
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.project {
+  background: white;
+  border: 1px solid #e6e7df;
+  border-radius: 5px;
+  overflow: hidden;
+  transition: transform .25s, box-shadow .25s;
+}
+
+.project:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(27,48,36,.08);
+}
+
+.project[hidden] { display: none; }
+
+.project-visual {
+  height: 205px;
+  background: #dce5dc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.project-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.visual-words {
+  font: 400 38px var(--serif);
+  color: var(--green-dark);
+  text-align: center;
+  padding: 20px;
+}
+
+.visual-two { background: #e9e4d7; }
+.visual-three { background: #dce6e9; }
+.visual-four { background: #e8ded5; }
+
+.project-body { padding: 25px; }
+
+.project-meta {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  color: var(--green);
+  font-size: 10px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: .1em;
+}
+
+.project h3 {
+  font: 700 20px/1.35 var(--heading);
+  margin: 14px 0 10px;
+  letter-spacing: -.04em;
+}
+
+.project p {
+  font-size: 12px;
+  color: var(--muted);
+  line-height: 1.9;
+  margin: 0;
+}
+
+.project-stack {
+  border-top: 1px solid var(--line);
+  margin-top: 20px;
+  padding-top: 14px;
+  color: #718071;
+  font-size: 10px;
+}
+
+.project-footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 17px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.project-footer span { color: var(--green); }
+
+.research {
+  background: var(--green-dark);
+  color: white;
+}
+
+.research .section-label { color: #b7cfb9; }
+.research .section-description { color: #c1cec3; }
+
+.research-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  margin-top: 40px;
+  background: rgba(255,255,255,.2);
+  border: 1px solid rgba(255,255,255,.2);
+}
+
+.research-item {
+  padding: 26px;
+  background: var(--green-dark);
+}
+
+.research-item .number {
+  font: 400 30px var(--serif);
+  color: #b6cbb6;
+}
+
+.research-item h3 {
+  font: 700 15px var(--heading);
+  margin: 15px 0 8px;
+}
+
+.research-item p {
+  color: #bdcabe;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.innovation {
+  background: #f0eee7;
+}
+
+.innovation-box {
+  margin-top: 30px;
+  background: white;
+  border: 1px solid var(--line);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 290px;
+}
+
+.innovation-content { padding: 40px; }
+
+.innovation-content h3 {
+  font: 400 34px/1.2 var(--serif);
+  margin: 13px 0;
+}
+
+.innovation-content p {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.innovation-art {
+  background: var(--green-pale);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 250px;
+  color: var(--green-dark);
+  font: 400 48px var(--serif);
+  text-align: center;
+  padding: 25px;
+}
+
+.innovation-art span {
+  display: block;
+  font: 11px var(--sans);
+  letter-spacing: .15em;
+  margin-top: 10px;
+}
+
+.timeline {
+  margin-top: 35px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 25px;
+}
+
+.timeline-card {
+  background: white;
+  border: 1px solid var(--line);
+  padding: 28px;
+}
+
+.date {
+  color: var(--green);
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: .12em;
+  font-weight: 800;
+}
+
+.timeline-card h3 {
+  font: 700 18px var(--heading);
+  margin: 12px 0 5px;
+}
+
+.organization {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.timeline-card p {
+  color: #68736a;
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.education-section { background: #eeefe9; }
+
+.education-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 32px;
+}
+
+.education-card {
+  background: white;
+  padding: 28px;
+  border: 1px solid var(--line);
+}
+
+.education-card h3 {
+  font: 700 18px var(--heading);
+  line-height: 1.5;
+  margin: 13px 0;
+}
+
+.education-card p {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.toolkit-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.tool {
+  background: white;
+  border: 1px solid var(--line);
+  padding: 18px;
+}
+
+.tool strong {
+  display: block;
+  font: 700 13px var(--heading);
+}
+
+.tool small {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.certifications {
+  margin-top: 45px;
+  border-top: 1px solid var(--line);
+  padding-top: 30px;
+}
+
+.cert-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 30px;
+  margin-top: 22px;
+}
+
+.cert-item {
+  padding: 13px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.cert-item strong {
+  display: block;
+  font-size: 12px;
+}
+
+.cert-item small {
+  color: var(--muted);
+  font-size: 10px;
+}
+
+.contact-section {
+  background: var(--green-dark);
+  color: white;
+  padding: 90px 0;
+}
+
+.contact-inner {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.contact-section .section-label { color: #b7cfb9; }
+
+.contact-section h2 {
+  font: 400 clamp(40px,6vw,65px)/1.1 var(--serif);
+  margin: 15px 0;
+}
+
+.contact-section p {
+  color: #c4d0c4;
+  font-size: 13px;
+}
+
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.contact-links a {
+  padding: 12px 17px;
+  border: 1px solid rgba(255,255,255,.3);
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.contact-links a:hover {
+  background: white;
+  color: var(--green-dark);
+}
+
+footer {
+  padding: 25px 0;
+  font-size: 10px;
+  color: var(--muted);
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity .65s ease, transform .65s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: none;
+}
+
+@media(max-width:800px) {
+  .hero-grid { grid-template-columns: 1fr; gap: 35px; }
+  .hero-art { min-height: 280px; max-width: 400px; }
+  .about-grid { grid-template-columns: 1fr; gap: 30px; }
+  .about-aside { border-left: 0; border-top: 1px solid var(--line); padding: 25px 0 0; }
+  .research-grid { grid-template-columns: 1fr; }
+  .toolkit-grid { grid-template-columns: repeat(2,1fr); }
+  .innovation-box { grid-template-columns: 1fr; }
+  .contact-inner { align-items: flex-start; flex-direction: column; }
+  .work-head { align-items: flex-start; flex-direction: column; }
+  .navlinks {
+    display: none;
+    position: absolute;
+    top: 76px;
+    left: 0;
+    right: 0;
+    padding: 22px 24px;
+    background: var(--bg);
+    border-bottom: 1px solid var(--line);
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .navlinks.open { display: flex; }
+  .menu-btn { display: block; }
+}
+
+@media(max-width:580px) {
+  .wrap { width: calc(100% - 32px); }
+  section { padding: 68px 0; }
+  .hero { padding: 70px 0; }
+  .hero h1 { font-size: 49px; }
+  .project-grid, .timeline, .education-grid, .cert-list { grid-template-columns: 1fr; }
+  .strip-inner { flex-direction: column; }
+  .footer-inner { flex-direction: column; }
+}
+</style>
 </head>
+
 <body>
-<header class="topbar"><div class="wrap"><nav>
-  <a class="brand" href="#home">Saffa<span>.</span></a>
-  <div class="navlinks"><a href="#about">About</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#certifications">Certifications</a><a class="nav-cta" href="#contact">Contact</a></div>
-</nav></div></header>
+
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="brand" href="#home">SAFFA<span>.</span></a>
+
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
+    <nav class="navlinks" id="navlinks">
+      <a href="#about">About</a>
+      <a href="#work">Projects</a>
+      <a href="#research">Research</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#contact" class="nav-cta">Let's connect ↗</a>
+    </nav>
+  </div>
+</header>
+
 <main>
-<section class="hero" id="home"><div class="wrap">
-  <div class="eyebrow">Health Economics · Policy Evaluation · Data Analysis</div>
-  <h1>Turning health data into <em>meaningful evidence.</em></h1>
-  <p>I'm Saffa Mariam, an MSc candidate at the University of Bologna with a background in healthcare management. I build analytical projects exploring health financing, pharmaceutical economics, public health and healthcare policy.</p>
-  <div class="actions"><a class="btn btn-light" href="#projects">Explore my work ↗</a><a class="btn btn-outline" href="mailto:saffa.muhammadsaleem@studio.unibo.it">Get in touch</a></div>
-  <div class="hero-meta"><span>Bologna, Italy</span><span>University of Bologna</span><span>Open to research opportunities</span></div>
-</div></section>
-<section id="about"><div class="wrap">
-  <div class="section-head"><div class="kicker">01 / About</div><h2>Research-minded. Data-driven. Healthcare-focused.</h2><p>A focused profile at the intersection of health economics, policy research and applied data analysis.</p></div>
-  <div class="about-grid">
-    <div class="panel"><p>I am pursuing an MSc in Health Economics, Management and Policy at the University of Bologna, building on a BBA in Healthcare Management from Jinnah Sindh Medical University.</p><p>My work uses public health, pharmaceutical and healthcare datasets to investigate practical questions—from cross-country health-financing patterns to budget-impact modelling and pharmacovigilance reporting. I aim to make analyses transparent, reproducible and clear about their assumptions and limitations.</p><p>I am particularly interested in research assistant opportunities in health economics and health policy evaluation.</p>
-      <div class="chips"><span class="chip">Python</span><span class="chip">Stata</span><span class="chip">SPSS</span><span class="chip">Excel</span><span class="chip">SAP Reporting</span><span class="chip">Jupyter Notebook</span><span class="chip">GitHub</span></div>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <div class="eyebrow">Health Economics · Research · Digital Innovation</div>
+
+      <h1>
+        Exploring better healthcare through
+        <em>evidence & innovation.</em>
+      </h1>
+
+      <p class="hero-description">
+        I'm Saffa Mariam, a Health Economics, Management and Policy
+        MSc candidate at the University of Bologna. I explore the
+        economics of healthcare, health systems, pharmaceutical
+        policy and data-driven decision-making.
+      </p>
+
+      <div class="actions">
+        <a class="btn btn-primary" href="#work">Explore my work ↗</a>
+        <a class="btn btn-secondary" href="#about">More about me</a>
+      </div>
+
+      <div class="hero-note">
+        Based in Bologna, Italy · University of Bologna
+      </div>
     </div>
-    <div class="panel"><div class="kicker">Areas of interest</div><div class="focus-list" style="margin-top:15px">
-      <div class="focus-item">Health economics<small>Pharmacoeconomics and budget-impact modelling</small></div>
-      <div class="focus-item">Health policy evaluation<small>Regression analysis and cross-country research</small></div>
-      <div class="focus-item">Healthcare financing<small>Public and household expenditure patterns</small></div>
-      <div class="focus-item">Real-world evidence<small>Pharmacovigilance and public datasets</small></div>
-    </div></div>
+
+    <div class="hero-art reveal" aria-label="Saffa Mariam monogram">
+      <div class="monogram">SM.</div>
+      <div class="art-label">Research · Economics · Healthcare</div>
+    </div>
   </div>
-</div></section>
-<section class="projects" id="projects"><div class="wrap">
-  <div class="section-head"><div class="kicker">02 / Selected work</div><h2>Research & analytical projects</h2><p>Independent projects using public datasets to explore questions in health systems, policy and pharmaceutical economics.</p></div>
-  <div class="project-grid">
-    <article class="project"><div class="project-top"><span class="num">PROJECT 01</span><span class="tag">Policy research</span></div><h3>European Food Policy & Obesity Analysis</h3><p>Explored food-policy indicators and adult obesity prevalence across 27 European countries using OLS regression. Included residual and influence diagnostics, with findings framed as exploratory associations rather than causal effects.</p><div class="stack">Python · pandas · NumPy · statsmodels · Seaborn</div></article>
-    <article class="project"><div class="project-top"><span class="num">PROJECT 02</span><span class="tag">Health financing</span></div><h3>COVID-19 Health Financing Shock</h3><p>Compared changes in government and household health-financing shares across 17 countries between 2019 and 2021 to describe shifts in financing composition during the pandemic.</p><div class="stack">WHO GHED · Python · pandas · Matplotlib</div></article>
-    <article class="project"><div class="project-top"><span class="num">PROJECT 03</span><span class="tag">Health systems</span></div><h3>Global Health Expenditure Efficiency</h3><p>Compared health-financing indicators across 10 countries over 2015–2022, examining government and household financing shares and differences in expenditure composition.</p><div class="stack">WHO GHED · Python · pandas · Matplotlib</div></article>
-    <article class="project"><div class="project-top"><span class="num">PROJECT 04</span><span class="tag">Pharmacoeconomics</span></div><h3>Semaglutide Budget-Impact Models</h3><p>Built five-year budget-impact models for the UK, USA and Italy using public population, epidemiological, healthcare and drug-cost data. Modelled eligible populations, uptake, annual costs, cost offsets and sensitivity scenarios.</p><div class="stack">Python · pandas · NumPy · Matplotlib</div></article>
-    <article class="project"><div class="project-top"><span class="num">PROJECT 05</span><span class="tag">Drug safety data</span></div><h3>Pharmacovigilance Signal Detection</h3><p>Cleaned and analysed FDA FAERS Q1 2026 spontaneous adverse-event reports to characterise reporting patterns and present exploratory findings through data visualisation.</p><div class="stack">FDA FAERS · Python · pandas · Matplotlib</div></article>
+</section>
+
+<div class="intro-strip">
+  <div class="wrap strip-inner">
+    <span>Health Economics</span>
+    <span>Healthcare Management</span>
+    <span>Data & Analytics</span>
+    <span>Policy Research</span>
   </div>
-</div></section>
-<section id="experience"><div class="wrap">
-  <div class="section-head"><div class="kicker">03 / Experience</div><h2>Professional experience</h2><p>Project support, operational reporting and cross-functional coordination.</p></div>
-  <div class="timeline">
-    <div class="card"><div class="entry"><div class="date">February 2024 – April 2024</div><h3>Project Support Intern — Data & Operations</h3><div class="place">Pakistan Petroleum Limited (PPL) · Karachi, Pakistan</div><p>Built SAP-driven performance dashboards tracking 3+ departmental KPIs and supported improvements to manual reporting workflows. Contributed to a process-optimisation initiative across HR, Finance and Operations. Coordinated an International Women’s Day event for 200+ attendees and analysed post-event feedback.</p></div></div>
-    <div class="card"><div class="entry"><div class="date">May 2023 – June 2023</div><h3>HR Project Support Intern — Diversity & Inclusion</h3><div class="place">Habib Bank Limited (HBL) · Karachi, Pakistan</div><p>Supported sign-language training, webinars and internship initiatives reaching 50+ participants. Worked with Karachi Vocational Training Center on inclusive-employment outreach.</p></div></div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap">
+    <div class="section-label">01 / A little about me</div>
+    <h2 class="section-title">Curiosity about healthcare.<br>Commitment to better decisions.</h2>
+
+    <div class="about-grid">
+      <div class="about-copy reveal">
+        <p>
+          My academic journey began with a BBA in Healthcare Management
+          from Jinnah Sindh Medical University in Pakistan. It introduced
+          me to the organisational, financial and operational challenges
+          that shape healthcare delivery.
+        </p>
+
+        <p>
+          I am now pursuing an MSc in Health Economics, Management and
+          Policy at the University of Bologna, where I am developing
+          a deeper understanding of healthcare systems, economic
+          evaluation, econometrics and pharmaceutical policy.
+        </p>
+
+        <p>
+          Alongside my studies, I work on independent analytical projects
+          using public health and pharmaceutical datasets. I enjoy
+          translating complex data into understandable findings,
+          visualisations and practical questions.
+        </p>
+
+        <p>
+          My long-term interest lies in the intersection of health
+          economics, research, technology and evidence-informed
+          healthcare decisions.
+        </p>
+
+        <div class="skills">
+          <span class="skill">Python</span>
+          <span class="skill">Stata</span>
+          <span class="skill">SPSS</span>
+          <span class="skill">Excel</span>
+          <span class="skill">Pandas</span>
+          <span class="skill">Econometrics</span>
+          <span class="skill">Data Visualisation</span>
+          <span class="skill">SAP Reporting</span>
+          <span class="skill">Jupyter</span>
+          <span class="skill">GitHub</span>
+        </div>
+      </div>
+
+      <aside class="about-aside reveal">
+        <div class="aside-title">Areas I am interested in</div>
+
+        <div class="interest">
+          <strong>Health Economics</strong>
+          <small>Economic evaluation and pharmacoeconomics</small>
+        </div>
+
+        <div class="interest">
+          <strong>Health Policy</strong>
+          <small>Policy evaluation and health system performance</small>
+        </div>
+
+        <div class="interest">
+          <strong>Healthcare Financing</strong>
+          <small>Expenditure, equity and financial protection</small>
+        </div>
+
+        <div class="interest">
+          <strong>Digital Health</strong>
+          <small>Technology and analytical tools for healthcare</small>
+        </div>
+
+        <div class="interest">
+          <strong>Real-World Evidence</strong>
+          <small>Pharmaceutical data and pharmacovigilance</small>
+        </div>
+      </aside>
+    </div>
   </div>
-</div></section>
-<section class="education" id="education"><div class="wrap">
-  <div class="section-head"><div class="kicker">04 / Education</div><h2>Academic background</h2><p>Healthcare management foundations, advanced health economics and policy training.</p></div>
-  <div class="edu-grid">
-    <div class="edu"><div class="date">September 2024 – Present · Expected July 2027</div><h3>MSc, Health Economics, Management and Policy (HEMAP)</h3><p>University of Bologna · Bologna, Italy</p><p>Relevant coursework: Health Policy Evaluation, Econometrics, Statistics for Healthcare, Pharmaceutical Economics and Health Management.</p></div>
-    <div class="edu"><div class="date">March 2018 – February 2023</div><h3>BBA, Healthcare Management</h3><p>Jinnah Sindh Medical University · Karachi, Pakistan</p><p>GPA: 3.72 / 4.00 · Relevant coursework: Hospital Operations, Health Information Systems, Business Analytics and Strategic Management.</p></div>
+</section>
+
+<!-- PROJECTS -->
+<section class="work-section" id="work">
+  <div class="wrap">
+    <div class="work-head">
+      <div>
+        <div class="section-label">02 / Selected work</div>
+        <h2 class="section-title">Research & projects.</h2>
+        <p class="section-description">
+          Independent analytical work exploring real questions in
+          healthcare financing, public health and pharmaceutical economics.
+        </p>
+      </div>
+    </div>
+
+    <div class="filters">
+      <button class="filter active" data-filter="all">All projects</button>
+      <button class="filter" data-filter="policy">Policy</button>
+      <button class="filter" data-filter="finance">Financing</button>
+      <button class="filter" data-filter="pharma">Pharma</button>
+      <button class="filter" data-filter="data">Data analysis</button>
+    </div>
+
+    <div class="project-grid" style="margin-top:22px">
+
+      <article class="project reveal" data-category="policy data">
+        <div class="project-visual visual-two">
+          <div class="visual-words">Food Policy<br>& Obesity</div>
+        </div>
+        <div class="project-body">
+          <div class="project-meta"><span>01 / Policy research</span><span>Europe</span></div>
+          <h3>European Food Policy & Obesity Analysis</h3>
+          <p>
+            Explored food-policy indicators and adult obesity prevalence
+            across 27 European countries using OLS regression, residual
+            analysis and influence diagnostics. Findings were treated
+            as exploratory associations.
+          </p>
+          <div class="project-stack">Python · pandas · NumPy · statsmodels · Seaborn</div>
+          <div class="project-footer"><span>Independent research</span><span>↗</span></div>
+        </div>
+      </article>
+
+      <article class="project reveal" data-category="finance data">
+        <div class="project-visual">
+          <img src="covid_shock_modern.png" alt="COVID-19 health financing analysis visualisation">
+        </div>
+        <div class="project-body">
+          <div class="project-meta"><span>02 / Health financing</span><span>17 countries</span></div>
+          <h3>COVID-19 Health Financing Shock</h3>
+          <p>
+            Compared changes in government and household health-financing
+            shares across 17 countries between 2019 and 2021 to explore
+            how financing composition changed during the pandemic.
+          </p>
+          <div class="project-stack">WHO GHED · Python · pandas · Matplotlib</div>
+          <div class="project-footer"><span>Independent research</span><span>↗</span></div>
+        </div>
+      </article>
+
+      <article class="project reveal" data-category="finance data">
+        <div class="project-visual">
+          <img src="health_expenditure_charts.png" alt="Global health expenditure charts">
+        </div>
+        <div class="project-body">
+          <div class="project-meta"><span>03 / Health systems</span><span>2015–2022</span></div>
+          <h3>Global Health Expenditure Analysis</h3>
+          <p>
+            Compared healthcare expenditure indicators across ten
+            countries, examining government and household financing
+            shares and differences in expenditure composition.
+          </p>
+          <div class="project-stack">WHO GHED · Python · pandas · Matplotlib</div>
+          <div class="project-footer"><span>Independent research</span><span>↗</span></div>
+        </div>
+      </article>
+
+      <article class="project reveal" data-category="pharma finance">
+        <div class="project-visual visual-four">
+          <div class="visual-words">Budget<br>Impact Analysis</div>
+        </div>
+        <div class="project-body">
+          <div class="project-meta"><span>04 / Pharmacoeconomics</span><span>5-year model</span></div>
+          <h3>Semaglutide Budget-Impact Models</h3>
+          <p>
+            Developed five-year budget-impact models for the UK, USA
+            and Italy using public population, epidemiological,
+            healthcare and drug-cost data. Explored uptake, treatment
+            costs, cost offsets and alternative scenarios.
+          </p>
+          <div class="project-stack">Python · pandas · NumPy · Matplotlib</div>
+          <div class="project-footer"><span>Independent modelling</span><span>↗</span></div>
+        </div>
+      </article>
+
+      <article class="project reveal" data-category="pharma data">
+        <div class="project-visual">
+          <img src="faers_pharma_vigilance.png" alt="Pharmacovigilance data analysis visualisation">
+        </div>
+        <div class="project-body">
+          <div class="project-meta"><span>05 / Drug safety</span><span>FDA FAERS</span></div>
+          <h3>Pharmacovigilance Signal Detection</h3>
+          <p>
+            Cleaned and analysed FDA FAERS Q1 2026 spontaneous
+            adverse-event reports to describe reporting patterns
+            and explore safety-reporting data through visualisation.
+          </p>
+          <div class="project-stack">FDA FAERS · Python · pandas · Matplotlib</div>
+          <div class="project-footer"><span>Exploratory analysis</span><span>↗</span></div>
+        </div>
+      </article>
+
+    </div>
   </div>
-</div></section>
-<section id="certifications"><div class="wrap">
-  <div class="section-head"><div class="kicker">05 / Professional development</div><h2>Certifications & programmes</h2><p>Additional learning across pharmaceutical development, analytics, project management and business.</p></div>
-  <div class="cert-grid">
-    <div class="cert"><div class="issuer">Forage · Pfizer</div><h3>Molecule to Market Job Simulation</h3><div class="year">October 2026</div></div>
-    <div class="cert"><div class="issuer">McKinsey.org</div><h3>McKinsey.org Forward Program</h3><div class="year">July 2025</div></div>
-    <div class="cert"><div class="issuer">Google · Coursera</div><h3>Google AI Essentials</h3><div class="year">May 2024</div></div>
-    <div class="cert"><div class="issuer">Google · Coursera</div><h3>Google Project Management Professional Certificate</h3><div class="year">February 2024</div></div>
-    <div class="cert"><div class="issuer">Google · Coursera</div><h3>Google Data Analytics Professional Certificate</h3><div class="year">2023</div></div>
-    <div class="cert"><div class="issuer">Macquarie University · Coursera</div><h3>Excel Skills for Business: Essentials</h3><div class="year">May 2023</div></div>
+</section>
+
+<!-- RESEARCH -->
+<section class="research" id="research">
+  <div class="wrap">
+    <div class="section-label">03 / Research perspective</div>
+    <h2 class="section-title">Questions that matter<br>for healthcare systems.</h2>
+    <p class="section-description">
+      My research interests focus on understanding how healthcare
+      resources are allocated, how policies affect outcomes and
+      how evidence can support better decisions.
+    </p>
+
+    <div class="research-grid">
+      <div class="research-item">
+        <div class="number">01</div>
+        <h3>Economic Evaluation</h3>
+        <p>Cost-effectiveness, budget-impact modelling, resource allocation and healthcare value.</p>
+      </div>
+
+      <div class="research-item">
+        <div class="number">02</div>
+        <h3>Health Systems & Financing</h3>
+        <p>Healthcare expenditure, financial protection, equity and system performance.</p>
+      </div>
+
+      <div class="research-item">
+        <div class="number">03</div>
+        <h3>Pharmaceutical Policy</h3>
+        <p>Medicine access, pharmaceutical economics, drug safety and real-world evidence.</p>
+      </div>
+    </div>
   </div>
-</div></section>
-<section class="contact" id="contact"><div class="wrap"><div class="contact-box">
-  <div><div class="kicker">06 / Contact</div><h2>Let's connect.</h2><p>For research opportunities, collaboration or professional enquiries.</p></div>
-  <div class="contact-links"><a href="mailto:saffa.muhammadsaleem@studio.unibo.it">Email ↗</a><a href="https://www.linkedin.com/in/saffa-mariam/" target="_blank" rel="noopener">LinkedIn ↗</a><a href="https://github.com/saffam" target="_blank" rel="noopener">GitHub ↗</a></div>
-</div></div></section>
+</section>
+
+<!-- INNOVATION -->
+<section class="innovation" id="innovation">
+  <div class="wrap">
+    <div class="section-label">04 / Beyond traditional research</div>
+    <h2 class="section-title">Research meets technology.</h2>
+    <p class="section-description">
+      I am interested in taking analytical methods beyond reports
+      and turning them into accessible digital tools.
+    </p>
+
+    <div class="innovation-box reveal">
+      <div class="innovation-content">
+        <div class="section-label">An area I am exploring</div>
+        <h3>Building useful tools for health economics.</h3>
+        <p>
+          I want to develop interactive applications that make
+          economic evaluation, healthcare data exploration and
+          decision analysis easier to understand and use.
+        </p>
+        <p>
+          My planned work includes cost-effectiveness calculators,
+          budget-impact models and healthcare analytics dashboards.
+        </p>
+        <span class="skill">Digital health innovation</span>
+        <span class="skill">Applied analytics</span>
+      </div>
+
+      <div class="innovation-art">
+        Evidence.<br>Economics.<br>Impact.
+        <span>THE FUTURE OF HEALTHCARE DECISIONS</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="wrap">
+    <div class="section-label">05 / Professional journey</div>
+    <h2 class="section-title">Experience & contribution.</h2>
+    <p class="section-description">
+      Experience in project support, reporting, operational coordination
+      and organisational initiatives.
+    </p>
+
+    <div class="timeline">
+      <article class="timeline-card reveal">
+        <div class="date">February 2024 – April 2024</div>
+        <h3>Project Support Intern — Data & Operations</h3>
+        <div class="organization">Pakistan Petroleum Limited · Karachi, Pakistan</div>
+        <p>
+          Supported SAP-driven performance dashboards tracking
+          departmental KPIs and improvements to manual reporting
+          workflows. Contributed to process optimisation across
+          HR, Finance and Operations. Coordinated an International
+          Women's Day event for 200+ attendees and analysed feedback.
+        </p>
+      </article>
+
+      <article class="timeline-card reveal">
+        <div class="date">May 2023 – June 2023</div>
+        <h3>HR Project Support Intern — Diversity & Inclusion</h3>
+        <div class="organization">Habib Bank Limited · Karachi, Pakistan</div>
+        <p>
+          Supported sign-language training, webinars and internship
+          initiatives reaching 50+ participants. Worked with Karachi
+          Vocational Training Center on inclusive-employment outreach.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section class="education-section" id="education">
+  <div class="wrap">
+    <div class="section-label">06 / Academic background</div>
+    <h2 class="section-title">Education.</h2>
+
+    <div class="education-grid">
+      <article class="education-card reveal">
+        <div class="date">September 2024 – Present · Expected July 2027</div>
+        <h3>MSc, Health Economics, Management and Policy</h3>
+        <strong>University of Bologna</strong>
+        <p>Bologna, Italy</p>
+        <p>
+          Relevant coursework: Health Policy Evaluation, Econometrics,
+          Statistics for Healthcare, Pharmaceutical Economics and
+          Health Management.
+        </p>
+      </article>
+
+      <article class="education-card reveal">
+        <div class="date">March 2018 – February 2023</div>
+        <h3>BBA, Healthcare Management</h3>
+        <strong>Jinnah Sindh Medical University</strong>
+        <p>Karachi, Pakistan</p>
+        <p>
+          GPA: 3.72 / 4.00. Relevant coursework: Hospital Operations,
+          Health Information Systems, Business Analytics and
+          Strategic Management.
+        </p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- TOOLKIT -->
+<section id="toolkit">
+  <div class="wrap">
+    <div class="section-label">07 / Technical toolkit</div>
+    <h2 class="section-title">Tools I work with.</h2>
+    <p class="section-description">
+      Analytical, statistical and productivity tools used in my
+      academic and independent project work.
+    </p>
+
+    <div class="toolkit-grid">
+      <div class="tool"><strong>Python</strong><small>Data analysis</small></div>
+      <div class="tool"><strong>Stata</strong><small>Statistical analysis</small></div>
+      <div class="tool"><strong>SPSS</strong><small>Statistical analysis</small></div>
+      <div class="tool"><strong>Excel</strong><small>Data & modelling</small></div>
+      <div class="tool"><strong>pandas</strong><small>Data manipulation</small></div>
+      <div class="tool"><strong>NumPy</strong><small>Numerical computing</small></div>
+      <div class="tool"><strong>Matplotlib</strong><small>Data visualisation</small></div>
+      <div class="tool"><strong>statsmodels</strong><small>Statistical modelling</small></div>
+      <div class="tool"><strong>Jupyter</strong><small>Research notebooks</small></div>
+      <div class="tool"><strong>SAP</strong><small>Operational reporting</small></div>
+      <div class="tool"><strong>GitHub</strong><small>Project documentation</small></div>
+      <div class="tool"><strong>Seaborn</strong><small>Data visualisation</small></div>
+    </div>
+
+    <div class="certifications">
+      <div class="section-label">Additional learning</div>
+      <h2 class="section-title" style="font-size:32px">Certifications & programmes.</h2>
+
+      <div class="cert-list">
+        <div class="cert-item">
+          <strong>Molecule to Market Job Simulation</strong>
+          <small>Pfizer · Forage · October 2026</small>
+        </div>
+        <div class="cert-item">
+          <strong>McKinsey.org Forward Program</strong>
+          <small>McKinsey.org · July 2025</small>
+        </div>
+        <div class="cert-item">
+          <strong>Google AI Essentials</strong>
+          <small>Google · Coursera · May 2024</small>
+        </div>
+        <div class="cert-item">
+          <strong>Google Project Management Professional Certificate</strong>
+          <small>Google · Coursera · February 2024</small>
+        </div>
+        <div class="cert-item">
+          <strong>Google Data Analytics Professional Certificate</strong>
+          <small>Google · Coursera · 2023</small>
+        </div>
+        <div class="cert-item">
+          <strong>Excel Skills for Business: Essentials</strong>
+          <small>Macquarie University · Coursera · May 2023</small>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+  <div class="wrap contact-inner">
+    <div>
+      <div class="section-label">08 / Get in touch</div>
+      <h2>Let's create<br>something meaningful.</h2>
+      <p>
+        Open to research opportunities, collaboration and
+        conversations around health economics and innovation.
+      </p>
+    </div>
+
+    <div class="contact-links">
+      <a href="mailto:saffa.muhammadsaleem@studio.unibo.it">Email ↗</a>
+      <a href="https://www.linkedin.com/in/saffa-mariam/" target="_blank" rel="noopener">LinkedIn ↗</a>
+      <a href="https://github.com/saffam" target="_blank" rel="noopener">GitHub ↗</a>
+    </div>
+  </div>
+</section>
+
 </main>
-<footer><div class="wrap footer-inner"><span>© <span id="year"></span> Saffa Mariam</span><span>Health Economics · Policy Evaluation · Data Analysis</span></div></footer>
-<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
-</body></html>
+
+<footer>
+  <div class="wrap footer-inner">
+    <span>© <span id="year"></span> Saffa Mariam. All rights reserved.</span>
+    <span>Health Economics · Research · Innovation</span>
+  </div>
+</footer>
+
+<script>
+document.getElementById("year").textContent = new Date().getFullYear();
+
+// Mobile navigation
+const menuBtn = document.getElementById("menuBtn");
+const navlinks = document.getElementById("navlinks");
+
+menuBtn.addEventListener("click", () => {
+  const isOpen = navlinks.classList.toggle("open");
+  menuBtn.setAttribute("aria-expanded", isOpen);
+  menuBtn.textContent = isOpen ? "×" : "☰";
+});
+
+navlinks.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", () => {
+    navlinks.classList.remove("open");
+    menuBtn.setAttribute("aria-expanded", "false");
+    menuBtn.textContent = "☰";
+  });
+});
+
+// Project filtering
+const filters = document.querySelectorAll(".filter");
+const projects = document.querySelectorAll(".project");
+
+filters.forEach(button => {
+  button.addEventListener("click", () => {
+    filters.forEach(item => item.classList.remove("active"));
+    button.classList.add("active");
+
+    const category = button.dataset.filter;
+
+    projects.forEach(project => {
+      const categories = project.dataset.category.split(" ");
+      project.hidden = category !== "all" && !categories.includes(category);
+    });
+  });
+});
+
+// Subtle scroll reveal
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add("visible");
+      observer.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.12 });
+
+document.querySelectorAll(".reveal").forEach(element => {
+  observer.observe(element);
+});
+</script>
+
+</body>
+</html>
